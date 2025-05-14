@@ -51,10 +51,10 @@ Le fichier `main.py` contient la boucle de jeu qui :
 - Gère les événements utilisateur (clics, fermeture, clavier).
 - Met à jour les entités (ennemis, défenses).
 
-## 📦 Modules principaux
+## Modules principaux
 
 ### `main.py`
-- Contient la boucle principale du jeu (while run:) avec les différents états du jeu (ACTMENU, ACTRUN, ACTOPTION).
+- Contient la boucle principale du jeu (`while run:`) avec les différents états du jeu (`ACTMENU`, `ACTRUN`, `ACTOPTION`).
 
 - Gère tous les événements utilisateurs : clics, touches, redimensionnement, pause, etc.
 
@@ -63,23 +63,23 @@ Le fichier `main.py` contient la boucle de jeu qui :
 ### `World`
 - Gère l’environnement de jeu (carte, santé du joueur, argent, vagues ennemies).
 
-- Fonction : process_data() pour charger la carte, process_enemies() pour gérer les vagues.
+- Fonction : `process_data()` pour charger la carte, `process_enemies()` pour gérer les vagues.
 
-- Attributs : health, money, level, enemy_list, waypoints.
+- Attributs : `health`, `money`, `level`, `enemy_list`, `waypoints`.
 
 ### `Enemy`
-- Classe pour les ennemis : sprite, barre de vie, comportement.
+- Classe pour les ennemis : `sprite`, barre de vie, comportement.
 
 - Attributs : vie, position, vitesse, type.
 
-- Fonction : update() pour avancer sur le chemin et recevoir des dégâts.
+- Fonction : `update()` pour avancer sur le chemin et recevoir des dégâts.
 
 ### `Turret`
-- Gère le comportement des tourelles :
+- Gère le comportement des défenses:
 
 - Placement, détection d’ennemis, tirs de projectiles.
 
-- Fonction : update() pour viser et tirer.
+- Fonction : `update()` pour viser et tirer.
 
 - Attributs : niveau, type (colosse, artillerie, lancier), cadence de tir, portée.
 
