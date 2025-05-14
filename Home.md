@@ -7,6 +7,8 @@
 - **Objectif** : Développer un jeu de type *Tower Defense* en Python, avec interface graphique, sons, animations et mécaniques fonctionnelles.
 - **Équipe** : Téis Huet, Ewenn Sampson, Simon Vourc’h
 
+![photo](https://drive.google.com/file/d/1bZuBsYYdnj5Qrje9EHQxxj_z7i8BgQPv/view?usp=drive_link)
+
 ---
 
 ## 2. 📋 Cahier des charges fonctionnel
@@ -22,15 +24,16 @@
 - **Système de vagues** : apparition progressive d’ennemis, avec une difficulté croissante.
 - **Placement des tours** : le joueur peut acheter et placer des tours sur des emplacements prédéfinis.
 - **Types d’ennemis** : différents ennemis avec vitesses et résistances variées.
-- **Gestion des ressources** : gain d’argent à chaque élimination, utilisé pour poser ou améliorer des tours.
+- **Gestion des ressources** : gain d’argent à chaque élimination, utilisé pour poser des défenses.
 - **Système de vies** : perte de points de vie si des ennemis atteignent la fin du chemin.
+- **Accélération des vagues** : appuyer sur la touche `espace` pour accélérer le jeu.
 
 ### 2.3. Interface utilisateur
 
 - Plateau de jeu affichant la carte, les chemins et les emplacements valides.
 - Interface intuitive avec boutons pour lancer la vague, placer des tours, ou mettre en pause.
-- Indicateurs visibles : argent, nombre de vies restantes, vague en cours.
-- Menu principal (Jouer, Options, Quitter) et menu d’options (mode fenêtre ou plein écran).
+- Indicateurs visibles : argent, nombre de vies restantes.
+- Menu principal (Jouer, Options, Quitter) et menu d’options (mode fenêtre ou plein écran), ainsi que le réglage du son.
 
 ### 2.4. Graphismes et ambiance
 
@@ -54,34 +57,37 @@ Le fichier `main.py` contrôle le jeu et gère :
 
 ##### `main.py`
 - Point d’entrée du programme et boucle principale.
-- Coordination entre les modules : interface, tours, ennemis, monde.
+- Coordination entre les modules : interface, défenses, ennemis, world et les boutons.
 - Gère les actions utilisateur et les transitions entre menus.
+- Gère l'importation des `sprites` ainsi que les différentes animation comme le fondue...
 
 ##### `World`
 - Gère les niveaux : carte, points de vie, argent, progression.
 - Fonctions clés : `process_data()` (carte), `process_enemies()` (vagues).
-- Attributs : `health`, `money`, `level`, `enemy_list`, `waypoints`.
+- Attributs : `health`, `money`, `level`, `enemy_list`, `waypoints`,`game_speed`.
 
 ##### `Enemy`
 - Classe représentant chaque ennemi.
-- Attributs : position, type, vie, vitesse.
+- Attributs : `position`, `enemy_type`, `health`, `speed`.
 - Fonction : `update()` pour le déplacement automatique et la prise de dégâts.
 
 ##### `Turret`
 - Classe représentant une tour de défense.
 - Gère la détection des ennemis à portée et le déclenchement des effets (ralentissement, zone, etc.).
 - Attributs : type (`colosse`, `artillerie`, `lancier`), portée, cadence, niveau.
-- Fonction : `update()` pour effectuer les actions de la tour.
+- Fonction : `update()` pour effectuer toutes les actions de la défense.
 
 ##### `Button` et `ToggleButton`
 - Composants de l’interface graphique (menus, options, achat de tours).
 - Gèrent les interactions clics et états actifs/inactifs.
+- Le `ToggleButton` sert à l'achat des tourelles pour faire un sprite sheet en 2 parties, une partie grisé lorsqu'on ne peux acheter de défense et une partie normale lorsque qu'on a assez d'argent pour acheter une défense
 
 ### 3.2. Contraintes techniques
 
 - Jeu fluide avec une gestion stable des FPS (60 images/seconde).
 - Redimensionnement dynamique de la fenêtre avec `scale_x` et `scale_y`.
 - Utilisation de Pygame pour l'affichage, les sons, les animations et les événements.
+- Utilisation de win32gui ainsi que win32con pour avoir une fenêtre flexible du jeu. (`pip install win32`)
 - Toutes les ressources (images, sons, cartes) doivent être correctement chargées.
 
 ### 3.3. Explication de certaines mécaniques internes
