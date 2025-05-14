@@ -5,7 +5,7 @@
 - **Nom du projet** : *Bastion des Âges*
 - **Contexte** : Projet de Terminale en spécialité NSI
 - **Objectif** : Développer un jeu de type *Tower Defense* en Python, avec interface graphique, sons, animations et mécaniques fonctionnelles.
-- **Équipe** : Téis Huet, Ewenn Sampson, Simon Vourc’h
+- **Équipe** : Téis, Ewenn, Simon
 
 ---
 
@@ -153,6 +153,6 @@ Le fichier `main.py` contrôle le jeu et gère :
 
 ## 7. 👥 Crédits
 
-- **Développement** : Téis Huet, Ewenn Sampson, Simon Vourc’h
-- **Graphismes** : Téis Huet (sprites et animations)
+- **Développement** : Téis, Ewenn, Simon
+- **Graphismes** : Téis (sprites et animations)
 - **Organisation** : Travail collectif 
