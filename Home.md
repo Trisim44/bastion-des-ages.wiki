@@ -1,104 +1,119 @@
-# 🏰 Cahier des charges : Tower Defence
+# 🏰 Cahier des charges – Bastion des Âges
 
-## 1. Introduction
+## 1. 🎯 Introduction
 
-- Nom du projet : "Bastion des Âges"
-- Contexte : Projet de terminale en spécialité NSI
-- Objectif du projet: Développer un jeu de type Tower Defense en Python, avec une interface graphique et des mécaniques de jeu fonctionnelles
-- Équipe : Téis Huet, Ewenn Sampson, Simon Vourc’h
+- **Nom du projet** : *Bastion des Âges*
+- **Contexte** : Projet de Terminale en spécialité NSI
+- **Objectif** : Développer un jeu de type *Tower Defense* en Python, avec interface graphique, sons, animations et mécaniques fonctionnelles.
+- **Équipe** : Téis Huet, Ewenn Sampson, Simon Vourc’h
 
-## 2. Cahier des charges fonctionnel
+---
 
-## 2.1. Description générale du jeu
+## 2. 📋 Cahier des charges fonctionnel
 
-- Un jeu où le joueur place des tours pour défendre un chemin contre des vagues d’ennemis.
-- Chaque tour a des caractéristiques différentes (dommages, vitesse d’attaque, portée...).
-- Les ennemis suivent un trajet prédéfini et doivent être éliminés avant d’atteindre l’arrivée.
+### 2.1. Description générale du jeu
 
-## 2.2. Fonctionnalités principales
+- Jeu de stratégie où le joueur place des tours pour défendre un chemin contre des vagues d’ennemis.
+- Les ennemis avancent automatiquement sur un trajet fixe et doivent être éliminés avant d'atteindre la fin du parcours.
+- Chaque tour a des caractéristiques différentes (dommages, portée, cadence...).
 
-- Système de vagues : apparition progressive des ennemis avec difficulté croissante.
-- Placement des tours : le joueur peut acheter et placer des tours sur une grille avec des emplacements pré-définis.
-- Types d’ennemis : plusieurs ennemis avec différentes vitesses et résistances.
-- Gestion des ressources : gain d’argent à chaque ennemi éliminé pour acheter des tours.
-- Système de vies : perte de vies si un ennemi atteint la fin du parcours.
-- Interface graphique : affichage des informations (argent, tours disponibles, vagues restantes).
+### 2.2. Fonctionnalités principales
 
-## 2.3. Interface utilisateur
+- **Système de vagues** : apparition progressive d’ennemis, avec une difficulté croissante.
+- **Placement des tours** : le joueur peut acheter et placer des tours sur des emplacements prédéfinis.
+- **Types d’ennemis** : différents ennemis avec vitesses et résistances variées.
+- **Gestion des ressources** : gain d’argent à chaque élimination, utilisé pour poser ou améliorer des tours.
+- **Système de vies** : perte de points de vie si des ennemis atteignent la fin du chemin.
 
-- Affichage du plateau de jeu (grille avec chemins prédéfinis).
-- Boutons et menus pour acheter des tours, lancer une vague, mettre en pause.
-- Indicateurs : score, argent, nombre de vies restantes.
+### 2.3. Interface utilisateur
 
-### Ergonomie du jeu 
+- Plateau de jeu affichant la carte, les chemins et les emplacements valides.
+- Interface intuitive avec boutons pour lancer la vague, placer des tours, ou mettre en pause.
+- Indicateurs visibles : argent, nombre de vies restantes, vague en cours.
+- Menu principal (Jouer, Options, Quitter) et menu d’options (mode fenêtre ou plein écran).
 
-- le jeu propose un menu option dans lequel on peut ajuster la taille de la fenêtre du jeu ( fenêtré ou pleine écran )
-- le jeu affiche un menu principale avec 3 boutons ( Jouer, Option, Quitter )
+### 2.4. Graphismes et ambiance
 
-### Graphismes et ambiance 
+- Style graphique pixel art sur le thème de la Préhistoire.
+- Sons adaptés aux actions du joueur : clics, achats, pause, victoire, etc.
+- Animations fluides pour les tourelles, la pause, le menu et les vagues.
 
-- le jeu est basé sur un design pixélisé avec thème préhistoire 
-- les sons sont adaptés à l'environnement et aux actions effectuer sur le jeu ( bouton achat, menu pause, menu options )
+---
 
-## 3. Cahier des charges techniques
+## 3. 🧑‍💻 Cahier des charges technique
 
 ### 3.1. Architecture du code
 
-### Boucle principale
+Le fichier `main.py` contrôle le jeu et gère :
 
-Le fichier `main.py` contient la boucle de jeu qui :
-- Rafraîchit l’affichage à chaque frame.
-- Gère les événements utilisateur (clics, fermeture, clavier).
-- Met à jour les entités (ennemis, défenses).
+- Les événements utilisateur (clavier, souris, redimensionnement).
+- L’affichage à chaque frame via la boucle de jeu.
+- Les états du jeu : menu, options, en jeu, pause, victoire/défaite.
 
-## Modules principaux
+#### Principaux modules :
 
-### `main.py`
-- Contient la boucle principale du jeu (`while run:`) avec les différents états du jeu (`ACTMENU`, `ACTRUN`, `ACTOPTION`).
+##### `main.py`
+- Point d’entrée du programme et boucle principale.
+- Coordination entre les modules : interface, tours, ennemis, monde.
+- Gère les actions utilisateur et les transitions entre menus.
 
-- Gère tous les événements utilisateurs : clics, touches, redimensionnement, pause, etc.
-
-- Coordonne tous les éléments affichés à l’écran.
-
-### `World`
-- Gère l’environnement de jeu (carte, santé du joueur, argent, vagues ennemies).
-
-- Fonction : `process_data()` pour charger la carte, `process_enemies()` pour gérer les vagues.
-
+##### `World`
+- Gère les niveaux : carte, points de vie, argent, progression.
+- Fonctions clés : `process_data()` (carte), `process_enemies()` (vagues).
 - Attributs : `health`, `money`, `level`, `enemy_list`, `waypoints`.
 
-### `Enemy`
-- Classe pour les ennemis : `sprite`, barre de vie, comportement.
+##### `Enemy`
+- Classe représentant chaque ennemi.
+- Attributs : position, type, vie, vitesse.
+- Fonction : `update()` pour le déplacement automatique et la prise de dégâts.
 
-- Attributs : vie, position, vitesse, type.
+##### `Turret`
+- Classe représentant une tour de défense.
+- Gère la détection des ennemis à portée et le déclenchement des effets (ralentissement, zone, etc.).
+- Attributs : type (`colosse`, `artillerie`, `lancier`), portée, cadence, niveau.
+- Fonction : `update()` pour effectuer les actions de la tour.
 
-- Fonction : `update()` pour avancer sur le chemin et recevoir des dégâts.
+##### `Button` et `ToggleButton`
+- Composants de l’interface graphique (menus, options, achat de tours).
+- Gèrent les interactions clics et états actifs/inactifs.
 
-### `Turret`
-- Gère le comportement des défenses:
+### 3.2. Contraintes techniques
 
-- Placement, détection d’ennemis, tirs de projectiles.
+- Jeu fluide avec une gestion stable des FPS (60 images/seconde).
+- Redimensionnement dynamique de la fenêtre avec `scale_x` et `scale_y`.
+- Utilisation de Pygame pour l'affichage, les sons, les animations et les événements.
+- Toutes les ressources (images, sons, cartes) doivent être correctement chargées.
 
-- Fonction : `update()` pour viser et tirer.
+### 3.3. Explication de certaines mécaniques internes
 
-- Attributs : niveau, type (colosse, artillerie, lancier), cadence de tir, portée.
+- **Animations** : chaque animation est composée d’un *spritesheet* découpé en frames, puis affiché dans une boucle avec un timer (`PLACEMENT_ANIM_INTERVAL`).
+- **Tourelles** : chaque type de défense utilise un *spritesheet* différent avec un nombre de frames adapté.
+- **Déplacement des ennemis** : les chemins sont définis par des points (`waypoints`) extraits d’un fichier `.tmj` (Tiled Map Editor), lu via `json.load()`.
 
-## 3.2. Contraintes techniques
+---
 
-- Le jeu doit être fluide avec une bonne gestion des FPS.
-- Code optimisé pour éviter les ralentissements.
-- Interface lisible et ergonomique.
-- Gérer toutes les animations et les sons ( défenses, ennemis, interface...)
+## 4. 🖼️ Interface graphique (GUI)
 
-## 3.3 Explication de notre code
+- Interface affichée via Pygame avec couches superposées (fond, carte, ennemis, tourelles, interface).
+- Boutons cliquables dynamiquement redimensionnés (plein écran ou fenêtre).
+- Système d’animation d’ouverture de menus et de transitions.
+- Affichage du texte via une police pixelisée personnalisée (`minecraft_font.ttf`).
 
-- Pour chaque animation : Téis à créée un spritesheet qu'on découpe selon le nombre d'image et qui, mit bout à bout donne une image animé.
-- Pour faire cela on a du mettre dans notre class Turret une fonction qui permet qui load les images et selon le type de défense les découpé car toutes les défenses n'ont pas le même nombre de frame.
-- Pour suivre les waypoints, c'est à dire le chemin par lequel passe les ennemies, on à du superposer notre carte sur un logiciel et séléctionné des points pour dessiner notre chemin à la suite de cela, on en extrait un fichier tmj qu'on va ouvrir avec json.load(file).
+---
 
-## 4. Interface utilisateur
+## 5. 🔮 Pistes d’amélioration
 
-- Affichage des ressources (argent, score, vie).
-- Boutons pour poser des tours.
-- Indication de la vague en cours.
-- Messages de victoire/défaite.
+- Ajout d’un système d’amélioration des tours (niveau 2, niveau 3...).
+- Nouvelles époques : Antiquité, Moyen-Âge, Futur...
+- Système de sauvegarde de la progression du joueur.
+- Editeur de cartes personnalisées avec importation `.tmj`.
+- Amélioration de l’IA ennemie (ciblage, vagues intelligentes).
+- Plus de types de tours avec effets spéciaux (ralentissement, poison, etc.).
+
+---
+
+## 6. 👥 Crédits
+
+- **Développement** : Téis Huet, Ewenn Sampson, Simon Vourc’h
+- **Graphismes** : Téis Huet (sprites et animations)
+- **Organisation** : Travail collectif 
