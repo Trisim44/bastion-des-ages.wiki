@@ -1,34 +1,34 @@
-# 🏰 Cahier des charges : Tower Defence 
+# 🏰 Cahier des charges : Tower Defence
 
 ## 1. Introduction
 
-Nom du projet : "Bastion des Âges"
-Contexte : Projet de terminale en spécialité NSI
-Objectif du projet: Développer un jeu de type Tower Defense en Python, avec une interface graphique et des mécaniques de jeu fonctionnelles
-Équipe : Téis Huet, Ewenn Sampson, Simon Vourc’h
+- Nom du projet : "Bastion des Âges"
+- Contexte : Projet de terminale en spécialité NSI
+- Objectif du projet: Développer un jeu de type Tower Defense en Python, avec une interface graphique et des mécaniques de jeu fonctionnelles
+- Équipe : Téis Huet, Ewenn Sampson, Simon Vourc’h
 
 ## 2. Cahier des charges fonctionnel
 
 ## 2.1. Description générale du jeu
 
-Un jeu où le joueur place des tours pour défendre un chemin contre des vagues d’ennemis.
-Chaque tour a des caractéristiques différentes (dommages, vitesse d’attaque, portée...).
-Les ennemis suivent un trajet prédéfini et doivent être éliminés avant d’atteindre l’arrivée.
+- Un jeu où le joueur place des tours pour défendre un chemin contre des vagues d’ennemis.
+- Chaque tour a des caractéristiques différentes (dommages, vitesse d’attaque, portée...).
+- Les ennemis suivent un trajet prédéfini et doivent être éliminés avant d’atteindre l’arrivée.
 
 ## 2.2. Fonctionnalités principales
 
-Système de vagues : apparition progressive des ennemis avec difficulté croissante.
-Placement des tours : le joueur peut acheter et placer des tours sur une grille avec des emplacements pré-définis.
-Types d’ennemis : plusieurs ennemis avec différentes vitesses et résistances.
-Gestion des ressources : gain d’argent à chaque ennemi éliminé pour acheter des tours.
-Système de vies : perte de vies si un ennemi atteint la fin du parcours.
-Interface graphique : affichage des informations (argent, tours disponibles, vagues restantes).
+- Système de vagues : apparition progressive des ennemis avec difficulté croissante.
+- Placement des tours : le joueur peut acheter et placer des tours sur une grille avec des emplacements pré-définis.
+- Types d’ennemis : plusieurs ennemis avec différentes vitesses et résistances.
+- Gestion des ressources : gain d’argent à chaque ennemi éliminé pour acheter des tours.
+- Système de vies : perte de vies si un ennemi atteint la fin du parcours.
+- Interface graphique : affichage des informations (argent, tours disponibles, vagues restantes).
 
 ## 2.3. Interface utilisateur
 
-Affichage du plateau de jeu (grille avec chemins prédéfinis).
-Boutons et menus pour acheter des tours, lancer une vague, mettre en pause.
-Indicateurs : score, argent, nombre de vies restantes.
+- Affichage du plateau de jeu (grille avec chemins prédéfinis).
+- Boutons et menus pour acheter des tours, lancer une vague, mettre en pause.
+- Indicateurs : score, argent, nombre de vies restantes.
 
 ### Ergonomie du jeu 
 
