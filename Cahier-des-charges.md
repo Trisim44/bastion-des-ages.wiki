@@ -9,13 +9,13 @@ Objectif du projet: Développer un jeu de type Tower Defense en Python, avec une
 
 ## 2. Cahier des charges fonctionnel
 
-### 2.1. Description générale du jeu
+## 2.1. Description générale du jeu
 
 Un jeu où le joueur place des tours pour défendre un chemin contre des vagues d’ennemis.
 Chaque tour a des caractéristiques différentes (dommages, vitesse d’attaque, portée...).
 Les ennemis suivent un trajet prédéfini et doivent être éliminés avant d’atteindre l’arrivée.
 
-### 2.2. Fonctionnalités principales
+## 2.2. Fonctionnalités principales
 
 Système de vagues : apparition progressive des ennemis avec difficulté croissante.
 Placement des tours : le joueur peut acheter et placer des tours sur une grille avec des emplacements pré-définis.
@@ -24,7 +24,7 @@ Gestion des ressources : gain d’argent à chaque ennemi éliminé pour acheter
 Système de vies : perte de vies si un ennemi atteint la fin du parcours.
 Interface graphique : affichage des informations (argent, tours disponibles, vagues restantes).
 
-### 2.3. Interface utilisateur
+## 2.3. Interface utilisateur
 
 Affichage du plateau de jeu (grille avec chemins prédéfinis).
 Boutons et menus pour acheter des tours, lancer une vague, mettre en pause.
