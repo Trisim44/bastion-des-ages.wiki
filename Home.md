@@ -7,7 +7,9 @@
 - **Objectif** : Développer un jeu de type *Tower Defense* en Python, avec interface graphique, sons, animations et mécaniques fonctionnelles.
 - **Équipe** : Téis Huet, Ewenn Sampson, Simon Vourc’h
 
-![photo](https://drive.google.com/file/d/1bZuBsYYdnj5Qrje9EHQxxj_z7i8BgQPv/view?usp=drive_link)
+---
+
+![Bastion des Âges - Tower Defence 14_05_2025 22_14_24](https://github.com/user-attachments/assets/89f71c34-e9a7-4875-8673-9e904cc3a95d)
 
 ---
 
@@ -107,7 +109,36 @@ Le fichier `main.py` contrôle le jeu et gère :
 
 ---
 
-## 5. 🔮 Pistes d’amélioration
+## 5. 🕹️ Comment jouer ?
+
+1. Lancer le jeu avec le fichier `main.py` dans un éditeur python, si ce n'est pas déjà fait, installer pygame et win32 avec la commande `pip install` dans un terminale
+
+2. Pour commencer appuyer sur **JOUER**
+---
+![Bastion des Âges - Tower Defence 14_05_2025 22_14_24](https://github.com/user-attachments/assets/f33088dd-154a-42e2-9d9a-2bc860b8463a)
+---
+3. Pour accéder aux paramètres, cliquer sur la roue dentée
+---
+![Bastion des Âges - Tower Defence 14_05_2025 22_15_08](https://github.com/user-attachments/assets/32d42e5a-02f8-479c-a36e-88472598cdeb)
+---
+4. Ensuite dans les paramètres : vous pouvez régler le son ainsi que la fenêtre du jeu (fenêtré ou plein écran).
+---
+![Bastion des Âges - Tower Defence 14_05_2025 22_15_25](https://github.com/user-attachments/assets/a2b9e861-b5a3-4ad3-8fd5-3b7857105949)
+---
+5. Pour lancer la première vague appuyer sur **COMMENCER**
+---
+![Bastion des Âges - Tower Defence 14_05_2025 22_15_34](https://github.com/user-attachments/assets/216da6a7-c119-443a-a338-76ae215dc82b)
+---
+6. Pour acheter des défenses : vous pouvez aller dans le magasin et choisir les défenses que vous souhaitez et les positionnés dans les zones rouges.
+---
+![Bastion des Âges - Tower Defence 14_05_2025 22_15_43](https://github.com/user-attachments/assets/7b364e76-f35c-412d-a022-323843fa795f)
+---
+7. Maintenant il ne vous reste plus qu'à jouer ! Si le jeu est trop lent, appuyer sur **ESPACE** pour accélérer la vitesse de la vague !
+---
+![Bastion des Âges - Tower Defence 14_05_2025 22_15_59](https://github.com/user-attachments/assets/0648f115-5230-45a0-a0dc-57694a8e6951)
+---
+
+## 6. 🔮 Pistes d’amélioration
 
 - Ajout d’un système d’amélioration des tours (niveau 2, niveau 3...).
 - Nouvelles époques : Antiquité, Moyen-Âge, Futur...
@@ -118,7 +149,7 @@ Le fichier `main.py` contrôle le jeu et gère :
 
 ---
 
-## 6. 👥 Crédits
+## 7. 👥 Crédits
 
 - **Développement** : Téis Huet, Ewenn Sampson, Simon Vourc’h
 - **Graphismes** : Téis Huet (sprites et animations)
