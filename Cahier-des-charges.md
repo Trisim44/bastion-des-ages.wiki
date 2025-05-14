@@ -88,6 +88,7 @@ Le fichier `main.py` contient la boucle de jeu qui :
 - Le jeu doit être fluide avec une bonne gestion des FPS.
 - Code optimisé pour éviter les ralentissements.
 - Interface lisible et ergonomique.
+- Gérer toutes les animations et les sons ( défenses, ennemis, interface...)
 
 ## 3.3 Explication de notre code
 
