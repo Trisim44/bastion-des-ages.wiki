@@ -26,7 +26,7 @@
 - **Système de vagues** : apparition progressive d’ennemis, avec une difficulté croissante.
 - **Placement des tours** : le joueur peut acheter et placer des tours sur des emplacements prédéfinis.
 - **Types d’ennemis** : différents ennemis avec vitesses et résistances variées.
-- **Gestion des ressources** : gain d’argent à chaque élimination, utilisé pour poser des défenses.
+- **Gestion des ressources** : gain d’argent à chaque élimination, utilisé pour poser des défenses. Possibilité de vendre ses défenses avec une remise de 50%.
 - **Système de vies** : perte de points de vie si des ennemis atteignent la fin du chemin.
 - **Accélération des vagues** : appuyer sur la touche `espace` pour accélérer le jeu.
 
