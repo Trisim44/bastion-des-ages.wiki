@@ -111,7 +111,8 @@ Le fichier `main.py` contrôle le jeu et gère :
 
 ## 5. 🕹️ Comment jouer ?
 
-### [⬇️ Télécharger le projet (ZIP)](https://drive.google.com/uc?export=download&id=1MA_BcvqX-yAJ3PteYQ6tMIJhcl34MzCu)
+### [⬇️ Télécharger le projet (ZIP)](https://drive.google.com/uc?export=download&id=1eoxmmyLams6bHKEhLJfRwzPMJkPjoYOf
+)
 
 1. Lancer le jeu avec le fichier `main.py` dans un éditeur python, si ce n'est pas déjà fait, installer pygame et win32 avec la commande `pip install` dans un terminale
 
